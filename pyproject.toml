@@ -5,7 +5,7 @@ description = "Marks the addresses, dates, people and phone numbers a mail menti
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "arkitekt[all]>=19.4.0",
+    "arkitekt[all]>=19.9.0",
     # alpaka.aopenai: the model, through alpaka's tunnel.
     "alpaka[openai]>=4.0.0",
     # setAnchors and the @kuvert/anchor structure.

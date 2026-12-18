@@ -3,20 +3,20 @@ revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "(python_full_version >= '3.15' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version >= '3.15' and platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version >= '3.15' and platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version >= '3.15' and platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version >= '3.15' and platform_python_implementation == 'CPython' and sys_platform == 'darwin')",
-    "(python_full_version == '3.14.*' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_python_implementation == 'CPython' and sys_platform == 'darwin')",
-    "(python_full_version < '3.14' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_python_implementation == 'CPython' and sys_platform == 'darwin')",
     "(python_full_version >= '3.15' and platform_machine != 'AMD64' and platform_machine != 'ARM64' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version >= '3.15' and platform_machine == 'AMD64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version >= '3.15' and platform_machine == 'ARM64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')",
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "(python_full_version >= '3.15' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version >= '3.15' and platform_machine == 'aarch64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version >= '3.15' and platform_machine == 'x86_64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version >= '3.15' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'darwin') or (python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32')",
+    "(python_full_version == '3.14.*' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_python_implementation == 'CPython' and sys_platform == 'darwin')",
     "(python_full_version == '3.14.*' and platform_machine != 'AMD64' and platform_machine != 'ARM64' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_machine == 'AMD64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version == '3.14.*' and platform_machine == 'ARM64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')",
     "python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
     "(python_full_version == '3.14.*' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'aarch64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_machine == 'x86_64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version == '3.14.*' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'darwin') or (python_full_version == '3.14.*' and platform_python_implementation != 'PyPy' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32')",
-    "(python_full_version < '3.14' and platform_machine != 'AMD64' and platform_machine != 'ARM64' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'AMD64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'ARM64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')",
-    "python_full_version < '3.14' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
-    "(python_full_version < '3.14' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'aarch64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'x86_64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'darwin') or (python_full_version < '3.14' and platform_python_implementation != 'PyPy' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32')",
     "python_full_version >= '3.14' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
     "python_full_version >= '3.14' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version >= '3.14' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "(python_full_version < '3.14' and platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_python_implementation == 'CPython' and sys_platform == 'darwin')",
+    "(python_full_version < '3.14' and platform_machine != 'AMD64' and platform_machine != 'ARM64' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'AMD64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32') or (python_full_version < '3.14' and platform_machine == 'ARM64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')",
+    "python_full_version < '3.14' and platform_python_implementation != 'PyPy' and sys_platform == 'emscripten'",
+    "(python_full_version < '3.14' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'aarch64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_machine == 'x86_64' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'linux') or (python_full_version < '3.14' and platform_python_implementation != 'CPython' and platform_python_implementation != 'PyPy' and sys_platform == 'darwin') or (python_full_version < '3.14' and platform_python_implementation != 'PyPy' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32')",
     "python_full_version < '3.14' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'",
     "python_full_version < '3.14' and platform_python_implementation == 'PyPy' and sys_platform == 'emscripten'",
     "python_full_version < '3.14' and platform_python_implementation == 'PyPy' and sys_platform != 'emscripten' and sys_platform != 'win32'",
@@ -252,7 +252,7 @@ wheels = [
 
 [[package]]
 name = "arkitekt"
-version = "19.5.0"
+version = "19.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -271,9 +271,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "watchfiles" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ff/e0/818ec543240ff74bafef0d7fc00b98d13fbf5ccf930e6df2cf32de04f444/arkitekt-19.5.0.tar.gz", hash = "sha256:db70f3c430e64a51cbc4d56eec41d8d66655e5a9cfc7d6da46943eb37fbff6be", size = 227829, upload-time = "2026-12-11T16:37:35.628Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a0/2e/833989f5623b2bc7a5e2e95fe33b08fbe6f33a7f0fad5b0f86c72fd5b012/arkitekt-19.9.0.tar.gz", hash = "sha256:492a547cff4e4d00c602cff6157c0ab6c173d87306f8f4d211a737c0ccfa796f", size = 229450, upload-time = "2026-12-17T22:22:42.883Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/88/0eb97fc7cf10574172617644b2fdeae650b0a6454ea1c98b079f488a45e3/arkitekt-19.5.0-py3-none-any.whl", hash = "sha256:5464c33277427ec8083aa1d7b9d5bff32f1dc7213003068e74ccf211e3afda3d", size = 279412, upload-time = "2026-12-11T16:37:34.003Z" },
+    { url = "https://files.pythonhosted.org/packages/76/92/7464910b88937c6ff9c93f8f5413fd040eb3366fd24b366ce81fea2b1ec0/arkitekt-19.9.0-py3-none-any.whl", hash = "sha256:58acf3ae8bae6591bdf18d1ed4e582b6ef99107f33a3651e273962176dbab843", size = 281208, upload-time = "2026-12-17T22:22:41.396Z" },
 ]
 
 [package.optional-dependencies]
@@ -307,7 +307,7 @@ wheels = [
 
 [[package]]
 name = "arkitekt-runtime"
-version = "11.1.0"
+version = "11.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkitekt-spec" },
@@ -317,14 +317,14 @@ dependencies = [
     { name = "opentelemetry-api" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/55/81/8a6c35b90d53efe3d8c0cbb6070989e445c68f6323db38655f8eb4a2676a/arkitekt_runtime-11.1.0.tar.gz", hash = "sha256:ab6af1cc1000a8b2f3ab0df7f786ed50cdfbb7055ead48c2799751c44f499c86", size = 146307, upload-time = "2026-12-11T16:16:10Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/0b/d1cec14326fa5be256b3a48e2c82927db62d67b80e792d38ec4775feb273/arkitekt_runtime-11.5.0.tar.gz", hash = "sha256:663655fa266f051a25f1ebbc1116cb84f32b22ff90dfde182f9f93ddb13b7737", size = 155846, upload-time = "2026-12-18T00:09:13.573Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/55/03/c6a47bdd194b26a4b2b2f19d5f13b0be387bb14479cd301313accda91b2f/arkitekt_runtime-11.1.0-py3-none-any.whl", hash = "sha256:5fcd6683c0355d4beaee47ef2ae7eb2869b4c6c79b620ede171988370c702ad6", size = 178284, upload-time = "2026-12-11T16:16:08.785Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/ea/5b2028b5d482e48c538641440f5cc9973ec2bb596621ebe2c1d34b1c0c28/arkitekt_runtime-11.5.0-py3-none-any.whl", hash = "sha256:76b77c82af6008c306bf59a77a3c721e0bc2c5ca16cd898bad23e77cdb0848fb", size = 188731, upload-time = "2026-12-18T00:09:12.2Z" },
 ]
 
 [[package]]
 name = "arkitekt-spec"
-version = "14.6.0"
+version = "14.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -334,9 +334,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3d/bb/9f6b2b6ed4aa9e26cafb7abcc51f102606f4a2edcbc79aa3e084b2bb46fc/arkitekt_spec-14.6.0.tar.gz", hash = "sha256:8ba8480e5c9866b06f1caa1d0c2284edc3bc6092da0c91ad7bfd48a51d50a2d9", size = 421031, upload-time = "2026-12-11T16:02:32.355Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ca/e1/744c0a7c600d8966cadaf3f52136b7167248b9502d37f307ed405743d916/arkitekt_spec-14.11.0.tar.gz", hash = "sha256:72bd890526382edd9cacf52f8aa2e4b54167bea64254928bb622c85212f60b13", size = 441181, upload-time = "2026-12-17T23:38:51.325Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/00/aa/e5620d0c2e9eeb7dc03937586559979f0d1e5aa95bd5e911e8160e892a74/arkitekt_spec-14.6.0-py3-none-any.whl", hash = "sha256:a5147fa2de5498b272a94563edd0246ff4f2e0157d4d7484c8e6c50e4c17f5ae", size = 481635, upload-time = "2026-12-11T16:02:31.081Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/b4/92018aa6ff92ccc549b9f69c63e84cb3ece173729b923ea0b86963d01ef4/arkitekt_spec-14.11.0-py3-none-any.whl", hash = "sha256:6ab3883a0caacf1d95fc9d325712ca758c555496fa5b741e0b31f13ba0974d43", size = 504064, upload-time = "2026-12-17T23:38:50.065Z" },
 ]
 
 [[package]]
@@ -597,7 +597,7 @@ wheels = [
 
 [[package]]
 name = "elektro"
-version = "8.2.0"
+version = "8.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkitekt-spec" },
@@ -616,9 +616,9 @@ dependencies = [
     { name = "xarray" },
     { name = "zarr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/af/f4/af2e524eb5a31845d5338f14d1a71eb1df8a36be947825e355fb162e2397/elektro-8.2.0.tar.gz", hash = "sha256:d3924c2303eb00b59cfe89abfad82eb86572ecf75d9928acf8655330218156c5", size = 331356, upload-time = "2026-12-14T11:35:30.131Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/73/c4/fbce304311862b9bf5c9e7918beecbf4cf5c091ca64e18a406d5cbec65f6/elektro-8.3.0.tar.gz", hash = "sha256:218b54529822bfe5b91bbd6c030e2b6a9d58f048521a97eb49b413e10b77c6eb", size = 331593, upload-time = "2026-12-14T13:40:41.489Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/73/05/43f99c08c5224092ec6eec2cb8b474e3a89ddd8c8cc5d5389511dd51d444/elektro-8.2.0-py3-none-any.whl", hash = "sha256:3b4c68f2a570c7f9b7be0df8972feb399502759e2c518f16ef26107d1b35e551", size = 347291, upload-time = "2026-12-14T11:35:29.05Z" },
+    { url = "https://files.pythonhosted.org/packages/09/57/c05cfc83f0f30aee1d575e0eb18b38d75c2e656c27500439c82cc85a0829/elektro-8.3.0-py3-none-any.whl", hash = "sha256:c294ea19a098df787ca8c67197af14cc9a7df2a35a367be91f515b9b14660608", size = 347550, upload-time = "2026-12-14T13:40:40.368Z" },
 ]
 
 [[package]]
@@ -1236,7 +1236,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "alpaka", extras = ["openai"], specifier = ">=4.0.0" },
-    { name = "arkitekt", extras = ["all"], specifier = ">=19.4.0" },
+    { name = "arkitekt", extras = ["all"], specifier = ">=19.9.0" },
     { name = "kuvert", specifier = ">=4.2.0" },
 ]
 
@@ -1266,7 +1266,7 @@ wheels = [
 
 [[package]]
 name = "mikro"
-version = "15.31.0"
+version = "16.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkitekt-spec" },
@@ -1281,9 +1281,9 @@ dependencies = [
     { name = "websockets" },
     { name = "zarr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/ee/1c42fa72e68708e71298bd11d66202c6d2cd4c566c97c9ba238aa52245af/mikro-15.31.0.tar.gz", hash = "sha256:4552ac54a55446637d3ecc8f0c599f9f7ac28af9c749e7f988c20bca579373d0", size = 760466, upload-time = "2026-12-14T13:38:50.787Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/dd/1ad4ef5143459a5ad0a5345aff02d6c5406aac9a020e16d82ca66225a08f/mikro-16.2.0.tar.gz", hash = "sha256:bc288ff2b83e926168481e2817da5db02efd1e8d179a671a5190110f62addc39", size = 787310, upload-time = "2026-12-17T10:24:43.849Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/e7/306516c68663c78b8ff836543a5581c094ea8eb845c338d5ecccb9f925d3/mikro-15.31.0-py3-none-any.whl", hash = "sha256:df036a4ecc3de642f2e203db8ad8f7f9b730d47926e0781c5f4496d0897eb291", size = 782977, upload-time = "2026-12-14T13:38:49.429Z" },
+    { url = "https://files.pythonhosted.org/packages/99/ac/b0c9ce1c7b3134f6e36e98c039fe9f86204988dc3f76c2a48814093e7547/mikro-16.2.0-py3-none-any.whl", hash = "sha256:2f2b357baf6ccd864d13a34321130df2bb19c87fbccadc75e01adb917551d7cd", size = 810074, upload-time = "2026-12-17T10:24:42.489Z" },
 ]
 
 [[package]]
@@ -2182,7 +2182,7 @@ wheels = [
 
 [[package]]
 name = "rekuest"
-version = "19.1.1"
+version = "19.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arkitekt-runtime" },
@@ -2194,9 +2194,9 @@ dependencies = [
     { name = "rath" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e7/73/4da5e18995fe66e65f9a3e73940c0d4e43eec4913c55089401f08a955927/rekuest-19.1.1.tar.gz", hash = "sha256:45c66fe9d9ee9a798ed218b9dfda458c9cc744619a151a1395fcc722926c8c5b", size = 229535, upload-time = "2026-12-03T15:16:01.997Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/58/a0e0f5367442e21578c10c9ccf2b972b63a4ec415da2c23d340429ede089/rekuest-19.7.0.tar.gz", hash = "sha256:a6e4a892fd45bf48d822ce42f2feae4c1910f0df4a3fb5ec8bda9eee80d756ad", size = 249947, upload-time = "2026-12-18T00:14:28.191Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6d/59/0ec2dfb86b0297a7254637ac172a411028ae3834b09d90edd3f7ba32bd11/rekuest-19.1.1-py3-none-any.whl", hash = "sha256:34bd1fa0a38e236d62c56ea5903cc3c0d6c3468bc396230b0877264e9ce9248a", size = 244249, upload-time = "2026-12-03T15:16:00.944Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/39/0b9f1d95adc864cc314e3dd5c6d6cb56b0e811058c411c180ae9a60b19dc/rekuest-19.7.0-py3-none-any.whl", hash = "sha256:9b0f3dcc249ce5bd784c0f1c36f49f6002467f9cd80c4745d7c22f30c1b868aa", size = 264756, upload-time = "2026-12-18T00:14:27.109Z" },
 ]
 
 [[package]]
